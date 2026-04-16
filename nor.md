@@ -4,7 +4,6 @@ Toma dos datos de 16 bits, les aplica la operación lógica NOR invirtiendo los 
 
 ¿Para qué sirve en un procesador real?
 Detectar ceros: Se usa un NOR para revisar si todos los bits de un resultado son cero. Esto le sirve al procesador para tomar decisiones.
-
 Es universal: Puede combinarse con otras para crear cualquier otro tipo de compuerta lógica
 
 Diseño en CircuitVerse
